@@ -1,0 +1,23 @@
+{
+  "name": "Brazil · IPCA",
+  "hosts": [
+    "apisidra.ibge.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_ipca",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_INFLATION.csv",
+          "BR_IPCA.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
