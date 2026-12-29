@@ -2,7 +2,7 @@
 
 Decompose Brazilian consumer inflation by item and region. Match the price index horizon with the period used in company pricing disclosures.
 
-**Macro and credit** · Python 3.11 · [Portfolio index](https://github.com/pedronipalhares/equity-research-data)
+**Macro and credit** · Python 3.11 · [Portfolio index](https://github.com/pedronipalhares/br-slaughter-ibge-extractor/tree/portfolio)
 
 > **Download verified** · The live run produced 2 local file(s) and passed the runner’s output checks. This confirms retrieval at test time. It does not establish that every historical period is complete.
 
